@@ -67,7 +67,7 @@
             </plugin>
             <plugin>
                 <artifactId>maven-failsafe-plugin</artifactId>
-                <version>3.5.4</version>
+                <version>3.6.1</version>
             </plugin>
             <!-- code coverage -->
             <plugin>
